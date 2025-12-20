@@ -1,5 +1,31 @@
-main{
+.main{
     max-width: 600px;
-    padding-inline: 10px;
+    padding: 20px 10px;
     margin-inline: auto;
+    position: relative;
+}
+
+.main-container{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    &__wrapper{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        border-bottom: solid 1px #e5e7eb;
+        padding: 10px 0;
+    }
+
+    &__add-button {
+        width: 136px;
+        height: 36px;
+        color: #ffffff;
+        background-color: #22c55e;
+
+        border: none;
+        border-radius: 10px;
+        cursor: pointer;
+    }
 }
